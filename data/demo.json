@@ -1,0 +1,213 @@
+
+{
+    "parents": [
+        {
+            "id": "P001",
+            "name": "Demo Parent",
+            "mobile": "+919000000001",
+            "studentIds": ["S001", "S002"]
+        }
+    ],
+    "students": [
+        {
+            "id": "S001",
+            "name": "Arun Kumar",
+            "registerNumber": "2025001",
+            "department": "Computer Science",
+            "batch": "2025-2027",
+            "semester": 3,
+            "profileImage": "/images/students/arun.jpg",
+            "gender": "Male"
+        },
+        {
+            "id": "S002",
+            "name": "Priya Kumar",
+            "registerNumber": "2026001",
+            "department": "Information Technology",
+            "batch": "2026-2029",
+            "semester": 1,
+            "profileImage": "/images/students/priya.jpg",
+            "gender": "Female"
+        }
+    ],
+    "academics": [
+        {
+            "studentId": "S001",
+            "attendance": {
+                "present": 92,
+                "absent": 6,
+                "onDuty": 2,
+                "records": [
+                    {
+                        "date": "2026-11-27",
+                        "subject": "Data Structures",
+                        "period": 1,
+                        "status": "Present"
+                    },
+                    {
+                        "date": "2026-11-27",
+                        "subject": "Database Systems",
+                        "period": 2,
+                        "status": "Present"
+                    },
+                    {
+                        "date": "2026-11-26",
+                        "subject": "Web Development",
+                        "period": 1,
+                        "status": "Absent"
+                    },
+                    {
+                        "date": "2026-11-25",
+                        "subject": "Operating Systems",
+                        "period": 3,
+                        "status": "On Duty"
+                    }
+                ]
+            },
+            "exams": {
+                "cgpa": 8.72,
+                "sgpa": 8.9,
+                "arrears": 0,
+                "assessments": [
+                    {
+                        "subject": "Data Structures",
+                        "assessment": "Internal Test 1",
+                        "marks": 46,
+                        "maximum": 50
+                    },
+                    {
+                        "subject": "Database Systems",
+                        "assessment": "Assignment 1",
+                        "marks": 19,
+                        "maximum": 20
+                    },
+                    {
+                        "subject": "Web Development",
+                        "assessment": "Internal Test 1",
+                        "marks": 44,
+                        "maximum": 50
+                    },
+                    {
+                        "subject": "Operating Systems",
+                        "assessment": "Internal Test 1",
+                        "marks": 45,
+                        "maximum": 50
+                    }
+                ]
+            },
+            "fees": {
+                "total": 75000,
+                "paid": 50000,
+                "payments": [
+                    {
+                        "receipt": "RC001",
+                        "date": "2026-07-10",
+                        "description": "Semester Fee",
+                        "amount": 25000,
+                        "mode": "UPI",
+                        "status": "Paid"
+                    },
+                    {
+                        "receipt": "RC002",
+                        "date": "2026-11-10",
+                        "description": "Semester Fee",
+                        "amount": 25000,
+                        "mode": "Bank Transfer",
+                        "status": "Paid"
+                    }
+                ]
+            },
+            "hostel": {
+                "name": "Boys Hostel",
+                "block": "Block A",
+                "room": "A-203",
+                "warden": "Demo Warden",
+                "contact": null,
+                "fees": 40000,
+                "paid": 30000
+            }
+        },
+        {
+            "studentId": "S002",
+            "attendance": {
+                "present": 95,
+                "absent": 5,
+                "onDuty": 0,
+                "records": [
+                    {
+                        "date": "2026-11-27",
+                        "subject": "Programming Fundamentals",
+                        "period": 1,
+                        "status": "Present"
+                    },
+                    {
+                        "date": "2026-11-26",
+                        "subject": "Mathematics",
+                        "period": 2,
+                        "status": "Present"
+                    }
+                ]
+            },
+            "exams": {
+                "cgpa": null,
+                "sgpa": null,
+                "arrears": 0,
+                "assessments": [
+                    {
+                        "subject": "Programming Fundamentals",
+                        "assessment": "Internal Test 1",
+                        "marks": 48,
+                        "maximum": 50
+                    },
+                    {
+                        "subject": "Mathematics",
+                        "assessment": "Assignment 1",
+                        "marks": 18,
+                        "maximum": 20
+                    }
+                ]
+            },
+            "fees": {
+                "total": 60000,
+                "paid": 40000,
+                "payments": [
+                    {
+                        "receipt": "RC003",
+                        "date": "2026-08-10",
+                        "description": "Semester Fee",
+                        "amount": 40000,
+                        "mode": "UPI",
+                        "status": "Paid"
+                    }
+                ]
+            },
+            "hostel": null
+        }
+    ],
+    "notices": [
+        {
+            "id": "N001",
+            "title": "Internal Assessment Schedule",
+            "message": "The upcoming internal assessment schedule will be published by the respective departments.",
+            "date": "2026-11-28",
+            "category": "Examination",
+            "studentId": null
+        },
+        {
+            "id": "N002",
+            "title": "Parent Portal Announcement",
+            "message": "Parents can now access student academic information through the Parent Portal.",
+            "date": "2026-11-27",
+            "category": "General",
+            "studentId": null
+        },
+        {
+            "id": "N003",
+            "title": "Hostel Fee Reminder",
+            "message": "Please review the outstanding hostel fee in the Hostel section.",
+            "date": "2026-11-26",
+            "category": "Hostel",
+            "studentId": "S001"
+        }
+    ]
+}
